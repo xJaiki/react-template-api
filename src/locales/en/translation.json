@@ -17,5 +17,21 @@
     "howItWorksTitle": "How It Works",
     "howItWorksDesc": "This demo uses react-i18next for internationalization. Translation files are stored in the locales directory.",
     "usageDesc": "To use i18n in your components, import the useTranslation hook and use the t function to translate your text."
+  },
+  "auth": {
+    "loginTitle": "Sign In",
+    "loginSubtitle": "Sign in to your account",
+    "registerTitle": "Create Account",
+    "registerSubtitle": "Create a new account",
+    "username": "Username",
+    "usernamePlaceholder": "Enter your username",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "loginButton": "Sign In",
+    "registerButton": "Create Account",
+    "switchToRegister": "Don't have an account? Sign up",
+    "switchToLogin": "Already have an account? Sign in",
+    "demoTitle": "🚀 Demo Information",
+    "demoDescription": "This is a demo authentication page. The form makes API calls to the authentication endpoints but doesn't actually authenticate users."
   }
 }

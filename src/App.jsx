@@ -4,6 +4,7 @@ import Layout from './components/layout/Layout';
 import Home from './pages/Home';
 import About from './pages/About';
 import I18nDemo from './pages/I18nDemo';
+import Auth from './pages/Auth';
 import NotFound from './pages/NotFound';
 import ErrorBoundary from './pages/ErrorBoundary';
 import ToastProvider from './components/ui/ToastProvider';
@@ -35,6 +36,14 @@ function App() {
             element={
               <Layout>
                 <I18nDemo />
+              </Layout>
+            }
+          />
+          <Route
+            path="/auth"
+            element={
+              <Layout>
+                <Auth />
               </Layout>
             }
           />

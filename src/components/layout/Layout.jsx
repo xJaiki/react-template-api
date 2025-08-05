@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Home, User, ExternalLink, Globe, Menu, X } from 'lucide-react';
+import { Home, User, ExternalLink, Globe, Menu, X, Shield } from 'lucide-react';
 import logo from '../../assets/logo.svg';
 import AnimatedLogo from '../ui/AnimatedLogo';
 import { AnimatedLogoWithText } from '../ui/AnimatedLogo';
@@ -73,6 +73,17 @@ const Layout = ({ children }) => {
                 <span>i18n Demo</span>
               </Link>
 
+              <Link
+                to="/auth"
+                className={`flex items-center space-x-2 transition-colors ${isActive('/auth')
+                  ? 'text-rose-600 font-medium'
+                  : 'text-gray-700 hover:text-rose-600'
+                  }`}
+              >
+                <Shield size={18} />
+                <span>Auth Demo</span>
+              </Link>
+
               <a
                 href="https://github.com/xjaiki/react-template"
                 target="_blank"
@@ -117,6 +128,14 @@ const Layout = ({ children }) => {
             <Globe size={22} />
             <span>i18n Demo</span>
           </Link>
+          <Link
+            to="/auth"
+            className="text-white hover:text-rose-300 flex items-center space-x-3"
+            onClick={() => setIsMobileMenuOpen(false)}
+          >
+            <Shield size={22} />
+            <span>Auth Demo</span>
+          </Link>
           <a
             href="https://github.com/yourusername/jaiki-react-template"
             target="_blank"
@@ -130,7 +149,7 @@ const Layout = ({ children }) => {
       </div>
 
       {/* Main content */}
-      <main className="flex-grow py-24">
+      <main className="flex-grow">
         {children}
       </main>
 

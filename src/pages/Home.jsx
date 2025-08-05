@@ -17,7 +17,7 @@ const Home = () => {
   }
 
   return (
-    <div className="">
+    <div className="py-24">
       <div className="container mx-auto px-4 z-20">
         <div className="max-w-3xl mx-auto text-center">
           <h1 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6">

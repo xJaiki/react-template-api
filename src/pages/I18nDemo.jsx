@@ -9,7 +9,7 @@ const I18nDemo = () => {
     };
 
     return (
-        <div className="py-12">
+        <div className="py-24">
             <div className="container mx-auto px-4">
                 <div className="max-w-3xl mx-auto">
                     <div className="text-center mb-8">
